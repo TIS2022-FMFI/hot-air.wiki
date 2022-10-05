@@ -1,8 +1,8 @@
 **Dátum**: 		5.10.2022
 **Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
 **Plánovaná agenda**:
-•	Poznámky zo stretnutia so zadávateľom
+* Poznámky zo stretnutia so zadávateľom
 
-Budúca agenda
+**Budúca agenda**:
 * LOGovanie
 
