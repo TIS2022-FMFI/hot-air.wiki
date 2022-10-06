@@ -3,7 +3,10 @@
 **Plánovaná agenda**:
 * Poznámky zo stretnutia so zadávateľom
 
+_Poznámky zo stretnutia so zadávateľom_
+Na stretnutiach sme si prešli a spísali poznámky pre zadávateľa.
 
 **Budúca agenda**:
-* LOGovanie
+* Tvorba katalógu požiadaviek
+* Prediskutovanie technológie, ktorá sa bude využívať
 
