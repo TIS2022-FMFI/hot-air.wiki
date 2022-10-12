@@ -1,0 +1,10 @@
+**Dátum**: 		12.10.2022
+**Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
+**Plánovaná agenda**:
+* Tvorba katalógu požiadaviek
+
+_Tvorba katalógu požiadaviek_
+Vytvorili sme katalóg požiadaviek.
+
+**Budúca agenda**:
+* Prediskutovanie technológie, ktorá sa bude využívať
