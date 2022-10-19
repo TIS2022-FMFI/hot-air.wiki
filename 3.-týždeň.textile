@@ -16,3 +16,7 @@ Predebatovali sme rôzne technológie a postupy, ktoré budeme využívať pri t
 
 **Budúca agenda**:
 * Tvorba návrhu
+* @Ivan preskúma technológiu XML
+* @Marek prebáda možnosť komunikácie dvoch nezávislých aplikácii na Windows OS
+* @Tomáš otestuje možnosť komunikácie ESP cez ETH a veci s tým spojené
+* @Karin začne pracovať na návrhu
