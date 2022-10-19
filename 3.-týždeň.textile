@@ -1,0 +1,18 @@
+**Dátum**: 		19.10.2022
+**Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
+**Plánovaná agenda**:
+* Úprava katalógu požiadaviek
+* Prediskutovanie technológie
+
+***
+
+_Úprava katalógu požiadaviek_
+Upravili sme katalóg požiadaviek podľa pripomienok profesora, pridali nové požiadavky a referencie.  
+
+_Prediskutovanie technológie, ktorá sa bude využívať_
+Predebatovali sme rôzne technológie a postupy, ktoré budeme využívať pri tvorbe systému. Predbežne sme sa pripravili na tvorbu návrhu.
+
+***
+
+**Budúca agenda**:
+* Tvorba návrhu
