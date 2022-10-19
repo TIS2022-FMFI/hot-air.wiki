@@ -1,3 +1,3 @@
-Welcome to the # hot-air wiki!
+Welcome to the **hot-air** wiki!
  
-Tu sa nachádzajú zápisnice z našich pravidelných meetingov.
+Tu sa nachádzajú _zápisnice_ z našich pravidelných meetingov.
