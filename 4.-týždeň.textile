@@ -11,8 +11,8 @@ Finálne sme upravili katalóg požiadaviek, aby sme ho mohli odoslať zadávate
 
 _Diskusia o samostatnej práci každého člena za uplynulý týždeň_
 Navzájom sme sa informovali o poznatkoch, ktoré sme zistili pri samostatnej práci za uplynulý týždeň. 
-@Ivan vysvetlil technológiu XML, akým spôsobom sa využíva na strane zadávateľa a ako ho pretvoriť na naše XML.
-@Marek vyskúšal komunikáciu dvoch nezávislých aplikácii na Windows OS, pomocou TCP socketu 
-@Tomáš spojazdnil objednané ESP. Vyskúšal komunikáciu ESP s Ethernetom a  tepelnou sondou s čipom MAX6675. Ďalej vyskúša komunikáciu s čipom od p. Petroviča.
-@Karin začala pracovať na návrhu.
+@Ivan vysvetlil technológiu XML, akým spôsobom sa využíva na strane zadávateľa a ako ho pretvoriť na naše XML. (issue #13)
+@Marek vyskúšal komunikáciu dvoch nezávislých aplikácii na Windows OS, pomocou TCP socketu. (issue #15)
+@Tomáš spojazdnil objednané ESP. Vyskúšal komunikáciu ESP s Ethernetom a  tepelnou sondou s čipom MAX6675. Ďalej vyskúša komunikáciu s čipom od p. Petroviča. (issue #3)
+@Karin začala pracovať na návrhu. (issue #14)
  
