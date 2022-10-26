@@ -15,5 +15,4 @@ Navzájom sme sa informovali o poznatkoch, ktoré sme zistili pri samostatnej pr
 @Marek vyskúšal komunikáciu dvoch nezávislých aplikácii na Windows OS, pomocou TCP socketu 
 @Tomáš spojazdnil objednané ESP. Vyskúšal komunikáciu ESP s Ethernetom a  tepelnou sondou s čipom MAX6675. Ďalej vyskúša komunikáciu s čipom od p. Petroviča.
 @Karin začala pracovať na návrhu.
-
-*** 
+ 
