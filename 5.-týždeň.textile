@@ -11,16 +11,16 @@ Diskusia o katalógu požiadaviek, návrhu a implementácii.
 
 _Práca na návrhu_
 Prediskutovali sme ako bude prebiehať práca na návrhu. Rozdelili sme si dané úlohy:
-@Ivan a @Karin budú pracovať na podrobnej špecifikácii vonkajších interfejsov (a ďalších častiach návrhu)
-@Marek začal pracovať na komunikácií servra s mikroprocesorom
-@Tomáš otestoval funkčnosť komunikácie medzi mikročipom a DATC čipom 
+@Ivan a @Karin budú pracovať na podrobnej špecifikácii vonkajších interfejsov (a ďalších častiach návrhu) (issue #14)
+@Marek začal pracovať na komunikácií servra s mikroprocesorom (issue #22)
+@Tomáš otestoval funkčnosť komunikácie medzi mikročipom a DATC čipom (issue #23)
 
  
 ***
 
 **Budúca agenda**:
 * Práca na návrhu a implementácií
-@Ivan a @Karin budú pracovať na návrhu
-@Marek otestuje komunikáciu servra s mikroprocesorom
-@Tomáš bude riešiť problém prečo nefunguje komunikácia medzi mikročipom a DATC čipom 
+@Ivan a @Karin budú pracovať na návrhu (issue #14)
+@Marek otestuje komunikáciu servra s mikroprocesorom (issue #22)
+@Tomáš bude riešiť problém prečo nefunguje komunikácia medzi mikročipom a DATC čipom (issue #23)
 * rozhodnúť sa či budeme používať TCP alebo HTTP medzi serverom a mikroprocesorom
