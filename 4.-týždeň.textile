@@ -19,5 +19,5 @@ Navzájom sme sa informovali o poznatkoch, ktoré sme zistili pri samostatnej pr
 ***
 
 **Budúca agenda**:
-* Diskusia o katalógu požiadaviek
+* Diskusia
 * Práca na návrhu
