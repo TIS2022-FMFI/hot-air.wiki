@@ -16,3 +16,8 @@ Navzájom sme sa informovali o poznatkoch, ktoré sme zistili pri samostatnej pr
 @Tomáš spojazdnil objednané ESP. Vyskúšal komunikáciu ESP s Ethernetom a  tepelnou sondou s čipom MAX6675. Ďalej vyskúša komunikáciu s čipom od p. Petroviča. (issue #3)
 @Karin začala pracovať na návrhu. (issue #14)
  
+***
+
+**Budúca agenda**:
+* Diskusia o katalógu požiadaviek
+* Práca na návrhu
