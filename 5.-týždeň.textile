@@ -1,22 +1,26 @@
 **Dátum**: 		2.11.2022
 **Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
 **Plánovaná agenda**:
-* Diskusia o katalógu požiadaviek
+* Diskusia
 * Práca na návrhu
 
 ***
 
-_Diskusia o katalógu požiadaviek_
-  
+_Diskusia_
+Diskusia o katalógu požiadaviek, návrhu a implementácii.
 
 _Práca na návrhu_
 Prediskutovali sme ako bude prebiehať práca na návrhu. Rozdelili sme si dané úlohy:
-@Ivan
-@Marek
-@Tomáš 
-@Karin
+@Ivan a @Karin budú pracovať na podrobnej špecifikácii vonkajších interfejsov (a ďalších častiach návrhu)
+@Marek začal pracovať na komunikácií servra s mikroprocesorom
+@Tomáš otestoval funkčnosť komunikácie medzi mikročipom a DATC čipom 
+
  
 ***
 
 **Budúca agenda**:
-* Práca na návrhu (text, diagramy..)
+* Práca na návrhu a implementácií
+@Ivan a @Karin budú pracovať na návrhu
+@Marek otestuje komunikáciu servra s mikroprocesorom
+@Tomáš bude riešiť problém prečo nefunguje komunikácia medzi mikročipom a DATC čipom 
+* rozhodnúť sa či budeme používať TCP alebo HTTP medzi serverom a mikroprocesorom
