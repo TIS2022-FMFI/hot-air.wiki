@@ -1,10 +1,12 @@
 **Dátum**: 		2.11.2022
 **Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
+
+***
+
 **Plánovaná agenda**:
 * Diskusia
 * Práca na návrhu
 
-***
 
 _Diskusia_
 Diskusia o katalógu požiadaviek, návrhu a implementácii.
