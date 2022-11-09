@@ -1,10 +1,12 @@
 **Dátum**: 		19.10.2022
 **Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
+
+***
+
 **Plánovaná agenda**:
 * Úprava katalógu požiadaviek
 * Prediskutovanie technológie
 
-***
 
 _Úprava katalógu požiadaviek_
 Upravili sme katalóg požiadaviek podľa pripomienok profesora, pridali nové požiadavky a referencie.  
