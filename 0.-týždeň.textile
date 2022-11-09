@@ -1,5 +1,8 @@
 **Dátum**: 		27.9.2022
 **Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
+
+***
+
 **Plánovaná agenda**:
 * Výber témy
 * Výber termínu pravidelného stretnutia skupiny
@@ -8,8 +11,6 @@
 * Cvičenie 1
 * Stretnutie so zadávateľom
 
-
-***
 
 _Výber témy_
 Ako skupina sme sa zhodli na viacerých témach. Dostali sme tému „Teplovzdušné ventilátory“.
