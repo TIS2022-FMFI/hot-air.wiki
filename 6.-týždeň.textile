@@ -1,11 +1,13 @@
 **Dátum**: 		9.11.2022
 **Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
+
+***
+
 **Plánovaná agenda**:
 * Diskusia
 * Review prvej práce na návrhu, práca na diagramoch 
 * Rozhodnúť sa či budeme používať TCP alebo HTTP medzi serverom a mikroprocesorom
 
-***
 
 _Diskusia_
 Diskusia o návrhu a implementácii.
