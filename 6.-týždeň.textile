@@ -6,17 +6,19 @@
 **Plánovaná agenda**:
 * Diskusia
 * Review prvej práce na návrhu, práca na diagramoch 
-* Rozhodnúť sa či budeme používať TCP alebo HTTP medzi serverom a mikroprocesorom
 
 
 _Diskusia_
 Diskusia o návrhu a implementácii.
 
+_Review prvej práce na návrhu, práca na diagramoch_  
+Prešli sme si návrh pokračovali sme prácou diagramu.
  
 ***
 
 **Budúca agenda**:
 * Práca na návrhu a implementácií
-@Ivan a @Karin budú pracovať na návrhu (issue #14)
-@Marek otestuje komunikáciu servra s mikroprocesorom (issue #22)
-@Tomáš bude riešiť problém prečo nefunguje komunikácia medzi mikročipom a DATC čipom (issue #23)
+* Rozhodnúť sa či budeme používať TCP alebo HTTP medzi serverom a mikroprocesorom
+
+@Ivan a @Karin budú pracovať na UML component diagram (issue #20)
+@Marek a @Tomáš budú pracovať na UML state, resp. UML sequence diagram (issue #27)
