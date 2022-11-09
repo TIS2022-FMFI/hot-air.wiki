@@ -1,3 +1,0 @@
-# Zapisnice
-bfdb
-* b1. 
