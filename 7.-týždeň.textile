@@ -1,0 +1,22 @@
+**Dátum**: 		16.11.2022
+**Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
+
+***
+
+**Plánovaná agenda**:
+* Diskusia
+* Review práce na diagramoch 
+
+
+_Diskusia_
+Diskusia o návrhu a implementácii.
+
+_Review práce na diagramoch_  
+Cez UDP funguje komunikacia medzi serverom a duchadlami. 
+Začala sa práca na UML sequence diagrame (issue #27 @Marek a @Tomáš) a UML component diagram (issue #20 @Ivan a @Karin).
+ 
+***
+
+**Budúca agenda**:
+* Práca na návrhu a implementácií
+* Rozhodnúť sa či budeme používať TCP alebo HTTP medzi serverom a mikroprocesorom
