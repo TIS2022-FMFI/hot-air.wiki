@@ -9,10 +9,9 @@
 
 
 _Diskusia_
-Diskusia o návrhu a implementácii.
+Diskusia o návrhu a implementácii. Cez UDP funguje komunikacia medzi serverom a duchadlami. 
 
 _Review práce na diagramoch_  
-Cez UDP funguje komunikacia medzi serverom a duchadlami. 
 Začala sa práca na UML sequence diagrame (issue #27 @Marek a @Tomáš) a UML component diagrame (issue #20 @Ivan a @Karin).
  
 ***
