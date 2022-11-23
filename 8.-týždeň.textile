@@ -1,0 +1,26 @@
+**Dátum**: 		23.11.2022
+**Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
+
+***
+
+**Plánovaná agenda**:
+* Diskusia
+* Review práce na diagramoch
+* Tvorba plánu implementácie 
+* Úprava katalógu požiadaviek
+
+
+_Review práce na diagramoch_  
+Spoločne sme si prešli vytvorené diagramy - UML sequence diagram (issue #27 @Marek a @Tomáš) a UML component diagram (issue #20 @Ivan a @Karin).
+
+_Tvorba plánu implementácie_
+Rozhodli sme sa na postupnosti kódenia a spísali sme plán implementácie.
+
+_Úprava katalógu požiadaviek_
+Upravili sme katalóg požiadaviek, podľa najnovších pripomienok.
+
+***
+
+**Budúca agenda**:
+* Práca na implementácií
+
