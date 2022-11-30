@@ -1,0 +1,26 @@
+**Dátum**: 		30.11.2022
+**Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
+
+***
+
+**Plánovaná agenda**:
+* Diskusia
+* Tvorba testovacích scenárov
+
+
+_Diskusia_  
+Spoločne sme si prešli novinky, kto sa ako posunul na zadelenej práci.
+
+_Tvorba testovacích scenárov_
+Spoločne sme vytvorili testovacie scenáre.
+
+***
+
+**Budúca agenda**:
+* Práca na implementácií
+* Tvorba GUI, issue #41, #42 @Karin
+* Načítavanie vstupného XML, issue #38 @Ivan
+* Riadenie servera, issue #39 @Marek
+* Vytvorenie exe, issue #40 @Marek
+* Arduino, issue #47 @Tomáš
+
