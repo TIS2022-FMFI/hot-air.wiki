@@ -22,8 +22,8 @@ _Výber termínu pravidelného stretnutia skupiny s cvičiacim_
 Stretnutia s cvičiacim sa budú konať každú stredu o 20:00 prostredníctvom MSTeams.
 
 _Rozdelenie rolí medzi členov tímu_
-Za **dokumentáciu **bude zodpovedný Ivan. 
-Na **implementáciu **bude dohliadať Marek. 
+Za **dokumentáciu** bude zodpovedný Ivan. 
+Na **implementáciu** bude dohliadať Marek. 
 Karin má na starosti **manažment práce**.
 Tomáš **manažment komunikácie**.   
 
