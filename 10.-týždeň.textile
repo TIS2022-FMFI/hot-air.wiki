@@ -1,0 +1,28 @@
+**Dátum**: 		7.12.2022
+**Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
+
+***
+
+**Plánovaná agenda**:
+* Práca na implementácií
+
+
+_Diskusia_  
+Spoločne sme si prešli novinky, kto sa ako posunul na zadelenej práci.
+
+_Práca na implementácií_
+* Tvorba GUI - pokračuje sa v kódení GUI aplikácie.
+* Načítavanie vstupného XML - funguje načítavanie XML, pridanie blokov a úprava mena bloku na vzorom XML súbore.
+* Riadenie servera - funguje UDP, TCP komunikácia s mikrokontrolérom
+* Vytvorenie exe - vytvorené, funkčné
+* Arduino - Po pripojení na sieť čaká na UDP packet od servera. Keď ho dostane, a autentifikuje server, pripojí sa TCP protokolom na server, IP adresa servera sa získa UDP packetom.
+
+***
+
+**Budúca agenda**:
+* Práca na implementácií
+* Tvorba GUI, issue #41, #42 @Karin
+* Úprava načítavania vstupného XML, issue #38 @Ivan
+* Vylepšovanie funkčnosti servera, issue #54 @Marek
+* Debug komunikácie TCP / UDP, issue #53 @Tomáš
+
