@@ -1,0 +1,24 @@
+**Dátum**: 		14.12.2022
+**Zoznam prítomných**: 	Ivan, Marek, Tomáš, Karin
+
+***
+
+**Plánovaná agenda**:
+* Práca na implementácií
+
+
+_Diskusia_  
+Spoločne sme si prešli novinky, kto sa ako posunul na zadelenej práci. Dohodli sme si termín ďalších stretnutí a prešli si ďalšiu prácu.
+
+_Práca na implementácií_
+* Tvorba GUI - pokračuje sa v kódení GUI aplikácie.
+* Úprava načítavania vstupného XML - upravilo sa načítavanie XML podľa dohody.
+* Vylepšovanie funkčnosti servera - vylepšila sa funkčnosť servera. Poriešilo sa chytanie exceptions.
+* Debug komunikácie TCP / UDP - začiatok implementácie TCP komunikácie. 
+
+***
+
+**Budúca agenda**:
+* Práca na implementácií
+* Spojenie jednotlivých komponentov, oprava prípadných konfliktov
+
