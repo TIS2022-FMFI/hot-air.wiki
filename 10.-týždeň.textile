@@ -21,7 +21,7 @@ _Práca na implementácií_
 
 **Budúca agenda**:
 * Práca na implementácií
-* Tvorba GUI, issue #41, #42 @Karin
+* Tvorba GUI, issue #41 @Karin
 * Úprava načítavania vstupného XML, issue #38 @Ivan
 * Vylepšovanie funkčnosti servera, issue #54 @Marek
 * Debug komunikácie TCP / UDP, issue #53 @Tomáš
