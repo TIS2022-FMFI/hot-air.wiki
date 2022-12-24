@@ -18,7 +18,7 @@ Spoločne sme vytvorili testovacie scenáre.
 
 **Budúca agenda**:
 * Práca na implementácií
-* Tvorba GUI, issue #41, #42 @Karin
+* Tvorba GUI, issue #41 @Karin
 * Načítavanie vstupného XML, issue #38 @Ivan
 * Riadenie servera, issue #39 @Marek
 * Vytvorenie exe, issue #40 @Marek
